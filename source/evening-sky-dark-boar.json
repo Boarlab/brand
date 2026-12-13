@@ -1,0 +1,75 @@
+{
+  "name": "Evening sky, dark boar",
+  "brand": "Boarlab",
+  "version": "1.0",
+  "source": {
+    "description": "Colours and canvas texture sampled from the boar and hounds painting (boar hunted by hounds under an evening sky).",
+    "method": "Median colour of masked regions in the reference image; texture taken from the upper sky."
+  },
+  "mark": {
+    "variant": "seal",
+    "description": "Cloven boar track in a ring, with BOARLAB set three times at equal 120° intervals and a dot centred between each repeat.",
+    "font": "EB Garamond",
+    "fontWeight": 600
+  },
+  "typography": {
+    "display": { "family": "EB Garamond", "weights": [400, 500, 600], "use": "Wordmark, headings, seal lettering" },
+    "body": { "family": "Libre Franklin", "weights": [400, 500, 600], "use": "Body text and UI" },
+    "wordmark": { "text": "boarlab", "case": "lowercase", "family": "EB Garamond", "weight": 500 }
+  },
+  "palette": {
+    "skyBlue":     { "hex": "#3B7093", "rgb": [59, 112, 147],  "source": "Top of the sky" },
+    "haze":        { "hex": "#99B5B2", "rgb": [153, 181, 178], "source": "Middle of the sky" },
+    "paleSky":     { "hex": "#D5D4AD", "rgb": [213, 212, 173], "source": "Sky near the horizon" },
+    "horizonGold": { "hex": "#C9A869", "rgb": [201, 168, 105], "source": "Sunset glow" },
+    "oak":         { "hex": "#58482A", "rgb": [88, 72, 42],    "source": "Trees" },
+    "boarBlack":   { "hex": "#231E14", "rgb": [35, 30, 20],    "source": "The boar's coat" },
+    "leather":     { "hex": "#6F452A", "rgb": [111, 69, 42],   "source": "Game bag on the ledge" },
+    "houndCream":  { "hex": "#DACBA7", "rgb": [218, 203, 167], "source": "The white hound" }
+  },
+  "pairings": [
+    {
+      "name": "Gold on boar black",
+      "recommended": true,
+      "ground": "boarBlack",
+      "mark": "horizonGold",
+      "appIcon": { "ground": "boarBlack", "mark": "skyBlue" },
+      "contrastRatio": 7.33,
+      "note": "Horizon glow on the boar's dark coat. Strongest contrast; works for text."
+    },
+    {
+      "name": "Cream on sky blue",
+      "ground": "skyBlue",
+      "mark": "houndCream",
+      "appIcon": { "ground": "skyBlue", "mark": "horizonGold" },
+      "contrastRatio": 3.33,
+      "note": "Open and fresh. Fine for the large mark; too low for small text."
+    },
+    {
+      "name": "Sky blue on pale sky",
+      "ground": "paleSky",
+      "mark": "skyBlue",
+      "appIcon": { "ground": "paleSky", "mark": "skyBlue" },
+      "contrastRatio": 3.53,
+      "note": "Light and airy. Large mark only."
+    },
+    {
+      "name": "Cream on leather",
+      "ground": "leather",
+      "mark": "houndCream",
+      "appIcon": { "ground": "leather", "mark": "haze" },
+      "contrastRatio": 5.11,
+      "note": "Warm and crafted. Works for text."
+    }
+  ],
+  "texture": {
+    "source": "Canvas weave and horizontal brush streaks from the painting's upper sky, made seamless (380 × 380 px tile).",
+    "inkMask": "ink-mask.png — alpha mask; raised weave knocks out part of the ink (opacity 0.35–1.0).",
+    "groundGrain": "canvas-grain.png — light/dark grain overlay for backgrounds.",
+    "usage": "Use the textured seal at large sizes (website, stickers, banners). Below about 64 px use the flat seal."
+  },
+  "accessibility": {
+    "contrastStandard": "WCAG 2.x",
+    "notes": "Ratios of 4.5:1 or more work for body text; 3:1 or more only for large text and graphics."
+  }
+}
